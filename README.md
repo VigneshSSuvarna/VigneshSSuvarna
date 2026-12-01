@@ -19,7 +19,7 @@ I'm a Computer Science Engineering student at **Atria Institute of Technology, B
 
 - 🔭 Currently exploring **RAG pipelines**, **scalable backend architecture** and **voice-driven AI interfaces**
 - 🛠️ Building: **HERMES**, a voice-activated desktop AI companion
-- 🌐 Portfolio: [portfolio-gamma-lovat-20.vercel.app](https://portfolio-gamma-lovat-20.vercel.app)
+- 🌐 Portfolio: https://vigneshsuvarna.vercel.app/
 - 💬 Ask me about: Python, React, Android (Kotlin), automation, LLMs
 - ⚡ Motto: *"Shipping things that actually work."*
 
